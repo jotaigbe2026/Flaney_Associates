@@ -1,22 +1,20 @@
 {
-  "title": "How Smart Materials Mean Smarter Sustainability",
-  "slug": "how-smart-materials-mean-smarter-sustainability",
-  "url": "https://www.flaneyassociates.com/blog/how-smart-materials-mean-smarter-sustainability.html",
-  "summary": "This article sits in advanced materials engineering and sustainable materials technology, which are among the material and manufacturing areas this practice works in directly. It speaks to materials selection, product development and technical due diligence, so it reaches readers already facing the kind of decision Flaney Associates is engaged to support. Selected for November 2026 from 20 eligible on-site articles.",
-  "highlight_excerpt": "In the race toward a more sustainable future, performance is no longer the only metric that matters. While strength, durability, and efficiency remain critical, the conversation is shifting toward something deeper: lifecycle design. At the heart of this evolution lies…",
+  "title": "Biomaterials: engineering materials that work with the human body",
+  "slug": "biomaterials-engineering-materials-that-work-with-the-human-body",
+  "url": "https://www.flaneyassociates.com/blog/biomaterials-engineering-materials-that-work-with-the-human-body.html",
+  "summary": "This article sits in advanced materials engineering, one of the material and manufacturing areas this practice works in directly. It speaks to materials selection and product development, so it reaches readers already facing the kind of decision Flaney Associates is engaged to support. Selected for December 2026 from 21 eligible on-site articles.",
+  "highlight_excerpt": "Every material that goes inside a human body must do something no bridge cable, aircraft fuselage, or phone screen must do: survive contact with a living system without killing it. The body is not a passive environment. It's warm, wet…",
   "_meta": {
-    "month": "2026-11",
-    "pool_size": 20,
+    "month": "2026-12",
+    "pool_size": 21,
     "matched_categories": [
-      "Advanced Materials Engineering",
-      "Sustainable Materials Technology"
+      "Advanced Materials Engineering"
     ],
     "themes": [
       "materials selection",
-      "product development",
-      "technical due diligence"
+      "product development"
     ],
-    "published": "2025-09-15",
+    "published": "2026-09-15",
     "selection": "sha256 rendezvous hash of month|slug, lowest wins"
   }
 }

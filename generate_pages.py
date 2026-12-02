@@ -1015,7 +1015,7 @@ SERVICES["expert-witness"] = dict(
 
                 <h2>By material and matter type</h2>
                 <ul>
-                    <li><a href="plastics-expert-witness.html">Plastics and polymer expert witness</a> &mdash; plastic product failure, degradation and stress cracking.</li>
+                    <li><a href="plastics-expert-witness.html">Polymer and plastics expert witness</a> &mdash; plastic product failure, degradation and stress cracking.</li>
                     <li><a href="composites-expert-witness.html">Composites expert witness</a> &mdash; fibre-reinforced and hybrid materials, delamination and interface failure.</li>
                     <li><a href="patent-expert-witness.html">Materials-science expert for patent matters</a> &mdash; infringement, invalidity and prior art.</li>
                     <li><a href="coatings-tanks-piping-expert-witness.html">Coatings, storage tank and piping expert witness</a> &mdash; protective coatings, underground storage tanks and flexible piping.</li>
@@ -1186,17 +1186,18 @@ _EXPERT_FOOT = """
 EXPERT_PAGES = {}
 
 EXPERT_PAGES["plastics-expert-witness"] = dict(
-    name="Plastics &amp; Polymer Expert Witness",
-    short="Plastics &amp; Polymers",
-    title="Plastics &amp; Polymer Expert Witness | Flaney Associates",
-    meta=("Independent plastics and polymer expert witness for product "
-          "liability, manufacturing and supply disputes. PhD polymer "
+    name="Polymer &amp; Plastics Expert Witness",
+    short="Polymers &amp; Plastics",
+    title="Polymer &amp; Plastics Expert Witness | Flaney Associates",
+    meta=("Independent polymer and plastics expert witness for product "
+          "liability, IP, manufacturing and supply disputes. PhD polymer "
           "scientist, Chartered Engineer. Confidential conflict checks."),
-    schema_desc=("Independent plastics and polymer expert witness for product "
-                 "liability, manufacturing and supply disputes."),
-    service_type="Plastics Expert Witness",
-    lede=("Independent polymer-science opinion on why a plastic part failed, "
-          "and whether the material, the design or the process was responsible."),
+    schema_desc=("Independent polymer and plastics expert witness for product "
+                 "liability, IP, manufacturing and supply disputes."),
+    service_type="Polymer Expert Witness",
+    lede=("An independent polymer expert witness on why a plastic part "
+          "failed, and whether the material, the design or the process was "
+          "responsible."),
     body="""
                 <h2>Disputes this covers</h2>
                 <ul>
@@ -1726,7 +1727,7 @@ INDUSTRY_PAGES = {
             "Can recycled or bio-derived content be introduced without giving up performance?",
         ],
         services=["failure-analysis", "materials-selection", "process-optimization"],
-        expert=("plastics-expert-witness", "Plastics and polymer expert witness"),
+        expert=("plastics-expert-witness", "Polymer and plastics expert witness"),
     ),
     "composites": dict(
         title="Composites Consultant | Flaney Associates",
@@ -1771,7 +1772,7 @@ INDUSTRY_PAGES = {
             "Is the housing material suitable for the drop, heat and chemical exposure a consumer will give it?",
         ],
         services=["failure-analysis", "materials-selection", "product-development"],
-        expert=("plastics-expert-witness", "Plastics and polymer expert witness"),
+        expert=("plastics-expert-witness", "Polymer and plastics expert witness"),
     ),
     "automotive": dict(
         title="Automotive Plastics &amp; Composites Consultant | Flaney Associates",
@@ -2221,7 +2222,7 @@ def build_attorney():
                         <p><a href="mailto:{pemail}">{pemail}</a><br>
                         <a href="tel:{ptel}">{pphone}</a></p>
                         <h3>Scope of expert work</h3>
-                        <p>Product liability, IP infringement and invalidity, manufacturing and supply disputes, and insurance or subrogation matters. See <a href="services/expert-witness.html">Expert Witness &amp; Litigation Support</a>.</p>
+                        <p>Product liability, IP infringement and invalidity, manufacturing and supply disputes, and insurance or subrogation matters. See <a href="services/expert-witness.html">Expert Witness &amp; Litigation Support</a>, or for plastic and polymer products, <a href="services/plastics-expert-witness.html">Polymer &amp; Plastics Expert Witness</a>.</p>
                     </div>
                 </div>
                 <div class="cta-form-wrapper">

@@ -751,7 +751,7 @@ ${extra || ''}    <link rel="icon" type="image/png" href="${up}favicon.png">
         composites: ['../industries/composites.html', 'Composites', 'client'],
         energy:     ['../industries/energy.html', 'Energy &amp; Oil/Gas', 'client'],
         plastics:   ['../industries/polymers-plastics.html', 'Polymers &amp; Plastics', 'client'],
-        'plastics-expert':   ['../services/plastics-expert-witness.html', 'Plastics &amp; Polymer Expert Witness', 'counsel'],
+        'plastics-expert':   ['../services/plastics-expert-witness.html', 'Polymer &amp; Plastics Expert Witness', 'counsel'],
         'composites-expert': ['../services/composites-expert-witness.html', 'Composites Expert Witness', 'counsel'],
         'coatings-expert':   ['../services/coatings-tanks-piping-expert-witness.html', 'Coatings, Storage Tank &amp; Piping Expert Witness', 'counsel'],
         manufacturing: ['../industries/manufacturing.html', 'Manufacturing &amp; Processing', 'client'],

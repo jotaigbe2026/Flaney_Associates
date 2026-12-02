@@ -4,7 +4,7 @@
   <!-- Pages -->
   <url>
     <loc>https://www.flaneyassociates.com/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -16,7 +16,7 @@
   </url>
   <url>
     <loc>https://www.flaneyassociates.com/attorney-inquiry.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -52,13 +52,13 @@
   </url>
   <url>
     <loc>https://www.flaneyassociates.com/services/expert-witness.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.flaneyassociates.com/services/plastics-expert-witness.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -100,7 +100,7 @@
   </url>
   <url>
     <loc>https://www.flaneyassociates.com/industries/polymers-plastics.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -118,7 +118,7 @@
   </url>
   <url>
     <loc>https://www.flaneyassociates.com/industries/consumer-products.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -175,6 +175,12 @@
   <url>
     <loc>https://www.flaneyassociates.com/blog/building-the-future-innovations-in-construction-materials.html</loc>
     <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.flaneyassociates.com/blog/energy-materials-the-chemistry-bottleneck-behind-batteries-solar-cells-and.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
